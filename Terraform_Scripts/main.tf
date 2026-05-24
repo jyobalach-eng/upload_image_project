@@ -46,11 +46,6 @@ resource "aws_s3_bucket_policy" "public_read_policy" {
   })
 }
 
-resource "aws_codestarconnections_connection" "github" {
-  name          = "github-connection"
-  provider_type = "GitHub"
-}
-
 
 module "lambda" {
   source = "./modules/lambda"
