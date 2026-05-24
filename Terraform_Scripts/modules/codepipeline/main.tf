@@ -68,12 +68,11 @@ resource "aws_codepipeline" "pipeline" {
       name             = "Source"
       category         = "Source"
       owner            = "AWS"
-      provider         = "CodeStarSourceConnection"
+      provider         = "GitHub"
       version          = "1"
       output_artifacts = ["source_output"]
       configuration = {
-        ConnectionArn    = "arn:aws:codeconnections:us-east-1:566057504080:connection/21d7d256-153b-4a86-bdda-210d6dc65e88"
-        FullRepositoryId = "HimakarC/upload_image_project"
+        FullRepositoryId = "jyobalach-eng/upload_image_project"
         BranchName       = "main"
       }
       run_order = 1
